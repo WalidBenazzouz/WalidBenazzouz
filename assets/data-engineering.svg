@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="252" viewBox="0 0 1080 252" role="img" aria-labelledby="title">
+<title id="title">Walid Benazzouz — Data Engineer in Casablanca, Morocco</title>
+<defs>
+<linearGradient id="night" x2="1" y2=".3"><stop stop-color="#07172e"/><stop offset="1" stop-color="#003987"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#1563dc"/><stop offset=".56" stop-color="#49c8fc"/><stop offset="1" stop-color="#a4f6ef"/></linearGradient>
+<clipPath id="bounds"><rect width="1080" height="252" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="1080" height="252" fill="url(#night)"/>
+<path d="M 557 260 C 734 220, 757 -135, 905 80 S 1100 180,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.35"/>
+<path d="M 559 257 C 734 212, 757 -123, 905 84 S 1100 171,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.37"/>
+<path d="M 561 254 C 734 204, 757 -111, 905 88 S 1100 162,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.39"/>
+<path d="M 563 251 C 734 196, 757 -99, 905 92 S 1100 153,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.40"/>
+<path d="M 565 248 C 734 188, 757 -87, 905 96 S 1100 144,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.42"/>
+<path d="M 567 245 C 734 180, 757 -75, 905 100 S 1100 135,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.44"/>
+<path d="M 569 242 C 734 172, 757 -63, 905 104 S 1100 126,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.46"/>
+<path d="M 571 239 C 734 164, 757 -51, 905 108 S 1100 117,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.48"/>
+<path d="M 573 236 C 734 156, 757 -39, 905 112 S 1100 108,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.49"/>
+<path d="M 575 233 C 734 148, 757 -27, 905 116 S 1100 99,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.51"/>
+<path d="M 577 230 C 734 140, 757 -15, 905 120 S 1100 90,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.53"/>
+<path d="M 579 227 C 734 132, 757 -3, 905 124 S 1100 81,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.55"/>
+<path d="M 581 224 C 734 124, 757 9, 905 128 S 1100 72,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.57"/>
+<path d="M 583 221 C 734 116, 757 21, 905 132 S 1100 63,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.58"/>
+<path d="M 585 218 C 734 108, 757 33, 905 136 S 1100 54,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.60"/>
+<path d="M 587 215 C 734 100, 757 45, 905 140 S 1100 45,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.62"/>
+<path d="M 589 212 C 734 92, 757 57, 905 144 S 1100 36,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.64"/>
+<path d="M 591 209 C 734 84, 757 69, 905 148 S 1100 27,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.66"/>
+<path d="M 593 206 C 734 76, 757 81, 905 152 S 1100 18,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.67"/>
+<path d="M 595 203 C 734 68, 757 93, 905 156 S 1100 9,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.69"/>
+<path d="M 597 200 C 734 60, 757 105, 905 160 S 1100 0,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.71"/>
+<path d="M 599 197 C 734 52, 757 117, 905 164 S 1100 -9,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.73"/>
+<path d="M 601 194 C 734 44, 757 129, 905 168 S 1100 -18,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.75"/>
+<path d="M 603 191 C 734 36, 757 141, 905 172 S 1100 -27,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.76"/>
+<path d="M 605 188 C 734 28, 757 153, 905 176 S 1100 -36,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.78"/>
+<path d="M 607 185 C 734 20, 757 165, 905 180 S 1100 -45,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.80"/>
+<path d="M 609 182 C 734 12, 757 177, 905 184 S 1100 -54,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.82"/>
+<path d="M 611 179 C 734 4, 757 189, 905 188 S 1100 -63,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.84"/>
+<path d="M 613 176 C 734 -4, 757 201, 905 192 S 1100 -72,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.85"/>
+<path d="M 615 173 C 734 -12, 757 213, 905 196 S 1100 -81,1150 0" fill="none" stroke="url(#wave)" stroke-width="1.45" opacity="0.87"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="52" y="46" width="27" height="4" rx="2" fill="#68e9de"/>
+<text x="96" y="54" font-size="16" fill="#9dece8" letter-spacing="3">CASABLANCA  /  MOROCCO</text>
+<text x="48" y="133" font-size="63" fill="#ffffff" font-weight="700" letter-spacing="-2">Walid Benazzouz</text>
+<text x="52" y="193" font-size="25" fill="#d2e8ff">Data Engineer   ·   Backend   ·   Applied AI</text>
+</g></g></svg>
