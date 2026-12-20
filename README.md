@@ -1,4 +1,4 @@
-![Walid Benazzouz — Data Engineer in Casablanca, Morocco. Full-stack development and applied AI.](wb-cover.svg)
+![Walid Benazzouz — Data Engineer in Casablanca, Morocco. Full-stack development and applied AI.](wb-cover-ivory.svg)
 
 <p align="center">
 <a href="https://www.linkedin.com/in/walid-ben-azzouz/"><strong>LinkedIn ↗</strong></a>　 · 　<a href="#experience">Experience</a>　 · 　<a href="#projects">Projects</a>　 · 　<a href="#toolkit">Toolkit</a>　 · 　<a href="#education">Education</a>　 · 　<a href="#after-hours">After hours</a>
@@ -10,7 +10,7 @@ One question connects my work in banking and applied AI. **Can someone trace the
 
 ## Experience
 
-![Crédit du Maroc · Data Engineer · September 2026 to present. End-to-end accounting, ETL and reporting.](wb-data.svg)
+![Crédit du Maroc · Data Engineer · September 2026 to present. End-to-end accounting, ETL and reporting.](wb-data-ivory.svg)
 
 <details>
 <summary><strong>Inside the role</strong>　 /　 From scheduled jobs to business reports</summary>
@@ -28,7 +28,7 @@ I coordinate several data projects and supervise scheduled ETL jobs. When two to
 
 </details>
 
-![Crédit du Maroc · Full-stack engineering internship · March to August 2026. Accounting entry validation and duplicate detection.](wb-cre.svg)
+![Crédit du Maroc · Full-stack engineering internship · March to August 2026. Accounting entry validation and duplicate detection.](wb-cre-ivory.svg)
 
 <details>
 <summary><strong>Final-year project</strong>　 /　 What happens to a rejected accounting entry?</summary>
@@ -44,14 +44,14 @@ I designed and developed a full-stack platform for **comptes rendus d’écritur
 
 </details>
 
-![Royal Air Maroc · Generative AI and backend internship · June to August 2025. Travel assistance in four languages.](wb-air.svg)
+![Royal Air Maroc · Generative AI and backend internship · June to August 2025. Travel assistance in four languages.](wb-air-ivory.svg)
 
 <details>
 <summary><strong>Behind the assistant</strong>　 /　 One knowledge base, four languages</summary>
 
 I built a retrieval-augmented assistant for questions about flights, bookings and airline services in **Arabic, French, English and Spanish**.
 
-![Retrieval pipeline from document chunks to a grounded answer](wb-rag.svg)
+![Retrieval pipeline from document chunks to a grounded answer](wb-rag-ivory.svg)
 
 The backend retrieved relevant passages before generating a response. I also built the administration interface for managing content and added authentication, role-based permissions and audit logs.
 
@@ -59,7 +59,7 @@ The backend retrieved relevant passages before generating a response. I also bui
 
 </details>
 
-![T-MAN Holding · Cybersecurity internship · July 2024. Infrastructure audit, firewall and backup automation.](wb-audit.svg)
+![T-MAN Holding · Cybersecurity internship · July 2024. Infrastructure audit, firewall and backup automation.](wb-audit-ivory.svg)
 
 <details>
 <summary><strong>Infrastructure work</strong>　 /　 From assessment to recovery</summary>
@@ -70,7 +70,7 @@ I reviewed existing systems, assessed infrastructure risks and documented the ch
 
 ## Projects
 
-![WeSelia, TeachMe, pneumonia detection and a cinema management platform](wb-projects.svg)
+![WeSelia, TeachMe, pneumonia detection and a cinema management platform](wb-projects-ivory.svg)
 
 <details>
 <summary><strong>WeSelia</strong>　 /　 Why did this candidate match?</summary>
@@ -116,7 +116,7 @@ I also maintain a small version tracker that checks Maven Central, distinguishes
 
 ## Education
 
-![Université Côte d’Azur, EMSI Casablanca and Lycée Yassamine](wb-school.svg)
+![Université Côte d’Azur, EMSI Casablanca and Lycée Yassamine](wb-school-ivory.svg)
 
 <details>
 <summary><strong>Degrees, certifications &amp; languages</strong>　 /　 English · Français · العربية · Deutsch</summary>
@@ -140,7 +140,7 @@ I also maintain a small version tracker that checks Maven Central, distinguishes
 
 ## After hours
 
-![Animated SQL debugging sketch. A join doubles the row count and a pixel robot chases a bug.](wb-shell.svg)
+![Animated SQL debugging sketch. A join doubles the row count and a pixel robot chases a bug.](wb-shell-ivory.svg)
 
 **A tiny SQL puzzle**　 One contract has three payments and two adjustments. You join both tables to the contract on its ID. How many rows do you get?
 
